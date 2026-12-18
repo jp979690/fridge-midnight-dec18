@@ -2,7 +2,7 @@
 """One line about opening the fridge at midnight.
 
 The scene is staged as a staff meeting nobody called: every leftover
-gets a speaking part, and the human leaves with nothing.
+gets a speaking part, and the human leaves with nothing approved.
 """
 import os
 
