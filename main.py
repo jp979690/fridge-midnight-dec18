@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Revision: line sharpened and gate limit re-checked before submission.
+# Revision: line sharpened, gate limit re-checked, and the meeting joke kept.
 """One line about opening the fridge at midnight."""
 import os
 
