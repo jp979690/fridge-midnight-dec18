@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
+# Revision: line sharpened and gate limit re-checked before submission.
 """One line about opening the fridge at midnight."""
 import os
 
-TEXT = "Opening the fridge at midnight is not hunger, it is a staff meeting: the leftover rice gives a speech, the cheese pretends not to know me, and I close the door having approved everyone's budget but my own."
+TEXT = "Opening the fridge at midnight is not hunger, it is a staff meeting: the leftover rice gives a speech, the cheese pretends not to know me, and I leave having approved everyone's budget but my own."
 
 assert len(TEXT) + 1 <= 280
 assert "\n" not in TEXT
